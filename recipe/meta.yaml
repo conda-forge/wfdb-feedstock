@@ -1,6 +1,6 @@
 {% set name = "wfdb" %}
-{% set version = "5.5.1" %}
-{% set sha256 = "638f8619e1e8022ca37addd9f067952321b84d85f3fe465121bebcb89817febe" %}
+{% set version = "5.10.0" %}
+{% set sha256 = "d17dff2704ffab679508f8dcebf7432d0afb9452d232f0c003d8397466361c7e" %}
 
 package:
   name: {{ name|lower }}
