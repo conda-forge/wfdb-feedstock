@@ -1,6 +1,6 @@
 {% set name = "wfdb" %}
-{% set version = "5.11.0" %}
-{% set sha256 = "49f2d9409caec157b5b528ac05cbba03066565a26497dd95baacf2e7b817cd35" %}
+{% set version = "5.12.0" %}
+{% set sha256 = "1fa90c0470a11532b07e1d6d4713ee213a91521eca80c9d6318aa666a9be4294" %}
 
 package:
   name: {{ name|lower }}
@@ -31,7 +31,7 @@ requirements:
     - requests >=2.31.0
     - fsspec >=2025.7.0
     - aiohttp >=3.10.11
-    - physionet >=0.7.2
+    - physionet >=0.11.0
 
 test:
   requires:
